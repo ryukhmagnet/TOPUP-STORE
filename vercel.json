@@ -1,1 +1,1 @@
-{"cleanUrls":true}
+{"rewrites":[{"source":"/(.*)","destination":"/api/index.js"}]}
