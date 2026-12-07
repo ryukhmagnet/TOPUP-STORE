@@ -33,7 +33,29 @@ const GAMES = {
   genshin: { name: 'Genshin Impact', items: [
     {label:'60 Genesis Crystal', price:15900}, {label:'300+30 Genesis', price:74900}, {label:'980+110 Genesis', price:249000}, {label:'1980+260 Genesis', price:479000}, {label:'3280+600 Genesis', price:799000}, {label:'6480+1600 Genesis', price:1599000}, {label:'Blessing of the Welkin Moon', price:74900}
   ]},
-}
+  ffmax: { name: 'Free Fire MAX', items: [{label:'100 Diamond', price:13000}, {label:'310 Diamond', price:39000}, {label:'520 Diamond', price:65000}, {label:'1060 Diamond', price:129000}, {label:'2180 Diamond', price:259000}] },
+
+  hok: { name: 'Honor of Kings', items: [{label:'80 Token', price:15000}, {label:'240 Token', price:45000}, {label:'400 Token', price:75000}, {label:'800 Token', price:149000}, {label:'1800 Token', price:329000}] },
+
+  mcgg: { name: 'Magic Chess Go Go', items: [{label:'60 Diamond', price:15000}, {label:'170 Diamond', price:39000}, {label:'350 Diamond', price:79000}, {label:'750 Diamond', price:159000}] },
+
+  codm: { name: 'Call of Duty Mobile', items: [{label:'80 CP', price:15000}, {label:'420 CP', price:69000}, {label:'880 CP', price:139000}, {label:'2400 CP', price:349000}] },
+
+  bloodstrike: { name: 'Blood Strike', items: [{label:'100 Gold', price:14000}, {label:'300 Gold', price:39000}, {label:'500 Gold', price:65000}, {label:'1000 Gold', price:129000}] },
+
+
+  deltaforce: { name: 'Delta Force', items: [{label:'60 Coins', price:14000}, {label:'300 Coins', price:69000}, {label:'680 Coins', price:149000}, {label:'1280 Coins', price:279000}] },
+  pb: { name: 'Point Blank', items: [{label:'1200 PB Cash', price:20000}, {label:'6000 PB Cash', price:95000}, {label:'12000 PB Cash', price:189000}] },
+  sausage: { name: 'Sausage Man', items: [{label:'60 Candy', price:13000}, {label:'300 Candy', price:65000}, {label:'680 Candy', price:139000}] },
+  hsr: { name: 'Honkai Star Rail', items: [{label:'60 Oneiric', price:15900}, {label:'300+30 Oneiric', price:79000}, {label:'980+110 Oneiric', price:249000}, {label:'1980+260 Oneiric', price:479000}, {label:'Express Supply Pass', price:74900}] },
+  zzz: { name: 'Zenless Zone Zero', items: [{label:'60 Polychrome', price:15900}, {label:'300+30 Polychrome', price:79000}, {label:'980+110 Polychrome', price:249000}, {label:'Inter-Knot Membership', price:74900}] },
+  wuwa: { name: 'Wuthering Waves', items: [{label:'60 Lunite', price:15900}, {label:'300+30 Lunite', price:79000}, {label:'980+110 Lunite', price:249000}, {label:'Lunite Subscription', price:74900}] },
+  lad: { name: 'Love and Deepspace', items: [{label:'60 Diamond', price:15900}, {label:'300 Diamond', price:79000}, {label:'980 Diamond', price:249000}] },
+  roblox: { name: 'Roblox (Robux)', items: [{label:'400 Robux', price:59900}, {label:'800 Robux', price:109000}, {label:'1700 Robux', price:219000}] },
+  fcmobile: { name: 'FC Mobile', items: [{label:'100 FC Points', price:14900}, {label:'520 FC Points', price:69000}, {label:'1050 FC Points', price:129000}, {label:'2150 FC Points', price:259000}] },
+  efootball: { name: 'eFootball', items: [{label:'100 Coin', price:14900}, {label:'550 Coin', price:79000}, {label:'1050 Coin', price:149000}, {label:'2150 Coin', price:289000}] },
+  coc: { name: 'Clash of Clans', items: [{label:'Gold Pass', price:119000}, {label:'500 Gold', price:79000}, {label:'1200 Gold', price:189000}] },
+};
 
 app.post('/api/register', (req,res)=>{
   const { name, email, password, wa } = req.body;
