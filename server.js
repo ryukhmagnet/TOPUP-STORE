@@ -91,4 +91,5 @@ app.post('/webhook', (req,res)=>{
   if(orders[order_id] && transaction_status==='settlement') orders[order_id].status='PAID';
   res.json({ok:true});
 });
-app.listen(3000, ()=> console.log('TopUp + Login jalan di http://localhost:3000'));
+if (require.main === module) { app.listen(3000, ()=> console.log('TopUp + Login jalan di http://localhost:3000')); }
+module.exports = app;
