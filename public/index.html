@@ -1,0 +1,121 @@
+<!DOCTYPE html><html lang="id"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>TOPUPKU — Top Up Game Termurah & Tercepat</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0} body{font-family:'Plus Jakarta Sans',sans-serif;background:#080B14;color:#fff;line-height:1.5} a{color:#fff;text-decoration:none} button{font-family:inherit}
+.nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;justify-content:space-between;align-items:center;padding:0 28px;height:68px;background:rgba(8,11,20,.9);backdrop-filter:blur(16px);border-bottom:1px solid rgba(255,255,255,.07)}
+.logo{font-size:24px;font-weight:800;letter-spacing:-.5px;display:flex;align-items:center;gap:8px}.logo span{color:#FFC700}.logo small{font-size:10px;background:#FFC700;color:#000;padding:3px 7px;border-radius:20px;font-weight:800}
+.nav-links{display:flex;gap:28px;font-size:14px;font-weight:600;color:#CBD5E1}.nav-links a:hover{color:#FFC700}.nav-links a.active{color:#fff}
+.btn-login{background:#fff;color:#000;padding:10px 20px;border-radius:100px;font-weight:700;font-size:13px;border:none;cursor:pointer}.btn-login:hover{background:#FFC700}
+.hero{padding:120px 28px 50px;max-width:1280px;margin:auto;display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;min-height:92vh}
+.hero-badge{display:inline-flex;gap:8px;align-items:center;background:rgba(255,199,0,.12);border:1px solid rgba(255,199,0,.3);color:#FFC700;padding:7px 13px;border-radius:100px;font-size:12px;font-weight:700}
+.hero h1{font-size:58px;line-height:1.02;letter-spacing:-1.5px;margin:18px 0 14px}.hero h1 em{font-style:normal;color:#FFC700}.hero h1 i{font-style:normal;background:linear-gradient(90deg,#FFC700,#FF6B00);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.hero p{color:#94A3B8;font-size:16px;max-width:500px}
+.search{margin:22px 0;display:flex;background:#121826;border:1px solid #1E293B;border-radius:16px;padding:6px;max-width:520px}.search input{flex:1;background:transparent;border:none;outline:none;color:#fff;padding:12px 14px;font-size:14px}.search button{background:#FFC700;border:none;padding:12px 20px;border-radius:12px;font-weight:800;cursor:pointer}
+.trust{display:flex;gap:24px;margin-top:20px;font-size:13px;color:#CBD5E1}.trust b{color:#fff;font-size:16px;display:block}.trust span{color:#64748B}
+.hero-card{background:#0F1524;border:1px solid #1E293B;border-radius:24px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.5)}
+.hero-card img{width:100%;height:320px;object-fit:cover;display:block}
+.hero-card-body{padding:18px;display:flex;justify-content:space-between;align-items:center}.price{font-size:20px;font-weight:800}.price s{font-size:13px;color:#64748B;font-weight:400}.buy{background:#FFC700;border:none;padding:10px 18px;border-radius:100px;font-weight:800;cursor:pointer}
+.section{max-width:1280px;margin:auto;padding:20px 28px 30px}.section-top{display:flex;justify-content:space-between;align-items:end;margin-bottom:18px}.section-top h2{font-size:28px;letter-spacing:-.5px}.section-top h2 span{color:#FFC700}.section-top p{color:#64748B;font-size:13px}
+.grid{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+.gcard{background:#0F1524;border:1px solid #1E293B;border-radius:20px;overflow:hidden;cursor:pointer;transition:.2s}.gcard:hover{transform:translateY(-5px);border-color:#FFC700}.gcard.active{border-color:#FFC700;box-shadow:0 0 0 3px rgba(255,199,0,.2)}
+.gcard img{width:100%;height:170px;object-fit:cover;display:block}.gcard-info{padding:14px}.gcard-info b{font-size:15px}.gcard-info p{font-size:12px;color:#64748B;margin-top:2px}.tag{display:inline-block;background:#16A34A;color:#fff;font-size:10px;padding:3px 8px;border-radius:20px;font-weight:700;margin-top:8px}
+.checkout{display:grid;grid-template-columns:1.1fr .9fr;gap:18px;margin-top:10px}
+.card{background:#0F1524;border:1px solid #1E293B;border-radius:22px;padding:20px}
+.card h3{font-size:16px;margin-bottom:4px}.card small{color:#64748B}
+.item{display:flex;justify-content:space-between;align-items:center;padding:15px;background:#080B14;border:1px solid #1E293B;border-radius:16px;margin-top:10px;cursor:pointer}.item:hover{border-color:#334155}.item.active{border-color:#FFC700;background:#1A2233}
+.item b{font-size:15px}.item p{font-size:12px;color:#64748B}
+input{width:100%;padding:14px 16px;border-radius:14px;border:1px solid #1E293B;background:#080B14;color:#fff;margin-top:10px;outline:none;font-size:14px}input:focus{border-color:#FFC700}
+.paybtn{width:100%;padding:16px;background:#FFC700;border:none;border-radius:14px;font-weight:800;font-size:16px;cursor:pointer;margin-top:14px;color:#000}.paybtn:hover{background:#FFD93D}
+.summary{background:#080B14;border:1px solid #1E293B;border-radius:14px;padding:14px;font-size:14px;line-height:1.8;margin-top:12px}
+.qrbox{text-align:center}.qrbox img{background:#fff;padding:12px;border-radius:16px;width:240px}
+.features{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:18px}.feat{background:#0F1524;border:1px solid #1E293B;border-radius:18px;padding:16px}.feat b{display:block;margin:8px 0 4px}.feat p{font-size:12px;color:#64748B}
+.footer{max-width:1280px;margin:30px auto 0;padding:24px 28px;border-top:1px solid #1E293B;display:flex;justify-content:space-between;color:#64748B;font-size:12px;flex-wrap:wrap;gap:10px}
+@media(max-width:900px){.hero{grid-template-columns:1fr;padding-top:100px}.hero h1{font-size:40px}.grid{grid-template-columns:repeat(2,1fr)}.checkout{grid-template-columns:1fr}.features{grid-template-columns:repeat(2,1fr)}.nav-links{display:none}.hero-card img{height:230px}}
+</style></head><body>
+<div class="nav"><div class="logo">⚡ TOPUP<span>KU</span> <small>RESMI</small></div><div class="nav-links"><a href="#games" class="active">Game</a><a href="#topup">Top Up</a><a href="#games">Promo</a><a href="#">Bantuan</a></div><div id="authArea"><button class="btn-login" onclick="openAuth()">Masuk / Daftar</button></div></div>
+
+<div class="hero">
+<div><span class="hero-badge">🔥 Promo Hari Ini — Diskon s.d 20% • Kode: TOPUPKU</span>
+<h1>Top Up Game<br><em>Paling Murah,</em><br><i>1 Menit Masuk.</i></h1>
+<p>Diamond & UC langsung masuk ke akun kamu. Bayar pakai QRIS — GoPay, OVO, DANA, ShopeePay & semua m-Banking.</p>
+<div class="search"><input id="searchInput" placeholder="Cari game kamu..." onkeydown="if(event.key==='Enter') searchGame()"><button onclick="searchGame()">Cari 🔍</button></div>
+<div class="trust"><div><b>128.400+</b><span>Transaksi Berhasil</span></div><div><b>4.9 / 5.0 ⭐</b><span>12.800 Ulasan</span></div><div><b>24 Jam</b><span>CS Online</span></div></div>
+</div>
+<div class="hero-card"><img src="https://images.unsplash.com/photo-1560253023-3ec5d502959f?w=1000&q=80"><div class="hero-card-body"><div><b>Mobile Legends</b><br><span style="color:#94A3B8;font-size:13px">86 Diamonds • Proses Instan</span><br><span class="price"><s>Rp 24.000</s> Rp 19.500</span></div><button class="buy" onclick="pilihGame('mlbb')">Beli →</button></div></div>
+</div>
+
+<div class="section" id="games"><div class="section-top"><div><h2>Game <span>Populer 🔥</span></h2><p>Pilih game favoritmu, top up dalam 1 menit</p></div><a href="#topup" style="font-size:13px;font-weight:700">Lihat Semua →</a></div><div class="grid" id="gamesGrid"></div></div>
+
+<div class="section" id="topup"><div class="section-top"><div><h2>Checkout — <span id="gameName">Mobile Legends</span></h2><p>Isi ID game dengan benar, diamond akan dikirim otomatis</p></div></div>
+<div class="checkout">
+<div class="card"><h3>1. Pilih Nominal</h3><small>Pilih diamond / UC yang kamu mau</small><div id="items"></div></div>
+<div class="card"><h3>2. Data Akun</h3><small>Pastikan ID benar, salah ID tidak bisa refund</small><input id="playerId" placeholder="ID Game — Contoh ML: 12345678 (1234)"><input id="wa" placeholder="No. WhatsApp — untuk bukti & komplain"><div class="summary"><b>Ringkasan Pesanan</b><br><span id="summary">Pilih nominal dulu ya</span></div><button class="paybtn" onclick="bayar()">⚡ BAYAR PAKAI QRIS</button><p style="font-size:11px;text-align:center;color:#64748B;margin-top:8px">🔒 Pembayaran aman via Midtrans • Garansi 100% uang kembali</p></div>
+</div>
+<div class="card qrbox" id="hasil" style="display:none;margin-top:18px"></div>
+<div class="features"><div class="feat">⚡<b>Proses 1 Menit</b><p>Diamond otomatis masuk setelah bayar, tanpa nunggu admin.</p></div><div class="feat">🛡️<b>100% Aman</b><p>Pembayaran terenkripsi via Midtrans, resmi & terpercaya.</p></div><div class="feat">💬<b>CS 24 Jam</b><p>Ada kendala? Chat WA kami, dibalas < 5 menit.</p></div><div class="feat">🏆<b>Harga Termurah</b><p>Harga reseller, lebih murah dari top up di dalam game.</p></div></div>
+</div>
+<div class="footer"><span>© 2026 TOPUPKU — Top Up Game Murah, Cepat & Aman</span><span>QRIS • GoPay • OVO • DANA • ShopeePay • M-Banking</span></div>
+
+<div id="authModal" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.85);z-index:999;align-items:center;justify-content:center">
+<div style="background:#0F1524;width:92%;max-width:380px;padding:24px;border-radius:20px;border:1px solid #1E293B">
+<h2 id="authTitle" style="font-size:22px">Selamat Datang 👋</h2><p style="color:#94A3B8;font-size:13px;margin:6px 0 14px">Masuk untuk melihat riwayat order & promo khusus member</p>
+<div id="regFields" style="display:none"><input id="regName" placeholder="Nama Lengkap"><input id="regWa" placeholder="No WhatsApp"></div>
+<input id="authEmail" placeholder="Email kamu"><input id="authPass" type="password" placeholder="Password (min 6 karakter)">
+<button class="paybtn" onclick="doAuth()" id="authBtn">MASUK</button>
+<p style="text-align:center;font-size:13px;margin-top:14px"><span id="authSwitchText">Belum punya akun?</span> <b style="color:#FFC700;cursor:pointer" onclick="toggleAuth()" id="authSwitchBtn">Daftar Gratis</b></p>
+<p style="text-align:center;font-size:12px;color:#64748B;cursor:pointer;margin-top:8px" onclick="closeAuth()">Tutup</p><p id="authError" style="color:#F87171;font-size:13px;text-align:center"></p>
+</div></div>
+
+<script>
+let GAMES={}, selGame='mlbb', selItem=null, authMode='login';
+const IMG={mlbb:'https://images.unsplash.com/photo-1560253023-3ec5d502959f?w=600&q=80', ff:'https://images.unsplash.com/photo-1552820728-8b83bb6b773f?w=600&q=80', pubg:'https://images.unsplash.com/photo-1542751371-adc38448a05e?w=600&q=80', valorant:'https://images.unsplash.com/photo-1547036967-23d11aacaee0?w=600&q=80', genshin:'https://images.unsplash.com/photo-1511512578047-dfb367046420?w=600&q=80'};
+fetch('/api/games').then(r=>r.json()).then(d=>{GAMES=d; renderGames(); renderItems();});
+function renderGames(){document.getElementById('gamesGrid').innerHTML=Object.keys(GAMES).map(k=>`<div class="gcard ${k===selGame?'active':''}" onclick="pilihGame('${k}')"><img src="${IMG[k]}"><div class="gcard-info"><b>${GAMES[k].name}</b><p>Top Up • Mulai Rp 10.000</p><span class="tag">● STOK READY</span></div></div>`).join('')}
+function pilihGame(k){selGame=k; selItem=null; document.getElementById('gameName').innerText=GAMES[k].name; renderGames(); renderItems(); updateSummary(); document.getElementById('topup').scrollIntoView({behavior:'smooth'});}
+function renderItems(){document.getElementById('items').innerHTML=GAMES[selGame].items.map((it,i)=>`<div class="item ${selItem===i?'active':''}" onclick="pilihItem(${i})"><span><b>${it.label}</b><p>${GAMES[selGame].name} • Resmi • Instan</p></span><b style="color:#FFC700">Rp ${it.price.toLocaleString()}</b></div>`).join('')}
+function pilihItem(i){selItem=i; renderItems(); updateSummary();}
+function updateSummary(){if(selItem===null){document.getElementById('summary').innerHTML='Pilih nominal dulu ya';return} const it=GAMES[selGame].items[selItem]; document.getElementById('summary').innerHTML=`Game: <b>${GAMES[selGame].name}</b><br>Item: <b>${it.label}</b><br>Total Bayar: <b style="color:#FFC700">Rp ${it.price.toLocaleString()}</b><br>Metode: QRIS (All E-Wallet)`;}
+async function bayar(){if(selItem===null) return alert('Pilih nominal dulu!'); const playerId=document.getElementById('playerId').value; if(!playerId) return alert('Isi ID Game dulu!'); const item=GAMES[selGame].items[selItem]; const token=localStorage.getItem('token'); const headers={'Content-Type':'application/json'}; if(token) headers['Authorization']='Bearer '+token; const res=await fetch('/create-payment',{method:'POST',headers,body:JSON.stringify({game:selGame,itemLabel:item.label,price:item.price,playerId})}); const data=await res.json(); const box=document.getElementById('hasil'); box.style.display='block'; box.innerHTML=`<h3>Scan QRIS Ini Untuk Bayar</h3><p style="color:#94A3B8">${GAMES[selGame].name} - ${item.label} - ID: ${playerId}</p><img src="${data.qrUrl}"><p style="font-size:12px;color:#94A3B8">Order: ${data.order_id}</p><p id="status">⏳ Menunggu pembayaran...</p>`; box.scrollIntoView({behavior:'smooth'}); let cek=setInterval(async()=>{const s=await fetch('/check/'+data.order_id).then(r=>r.json()); if(s.status==='PAID'){document.getElementById('status').innerHTML='<h2 style="color:#22C55E">✅ LUNAS! Diamond Segera Masuk</h2>'; clearInterval(cek);}},3000);}
+function searchGame(){
+  let q = document.getElementById('searchInput').value.toLowerCase().trim();
+  if(!q){ alert('Ketik nama game dulu'); return; }
+  // Normalisasi typo: mobil = mobile, legend = legends, ff = free fire, dll
+  if(q.includes('mobil') || q.includes('mobile') || q.includes('legend') || q==='ml' || q==='mlbb' || q.includes('mlbb')) q='mobile legends';
+  else if(q.includes('free') || q==='ff' || q.includes('fire')) q='free fire';
+  else if(q.includes('pubg') || q.includes('pupg') || q.includes('battleground')) q='pubg mobile';
+  else if(q.includes('val') || q.includes('valo')) q='valorant';
+  else if(q.includes('genshin') || q.includes('gensin') || q.includes('gi')) q='genshin impact';
+  else if(q.includes('honor') || q.includes('hok')) q='honor of kings';
+  let found = null;
+  for(let k of Object.keys(GAMES)){
+    let name = GAMES[k].name.toLowerCase();
+    // Cocokin per kata, biar 'mobil legend' ketemu 'mobile legends'
+    let qWords = q.split(' ');
+    let nameWords = name.split(' ');
+    // Kalo ada 1 kata yang mirip, anggap ketemu
+    for(let qw of qWords){
+      for(let nw of nameWords){
+        if(nw.startsWith(qw.slice(0,4)) || qw.startsWith(nw.slice(0,4)) || nw.includes(qw) || qw.includes(nw)){
+          found = k; break;
+        }
+      }
+      if(found) break;
+    }
+    if(found) break;
+  }
+  if(found){
+    pilihGame(found);
+    document.getElementById('gamesGrid').scrollIntoView({behavior:'smooth'});
+  } else {
+    alert('Game "' + document.getElementById('searchInput').value + '" gak ketemu. Coba: Mobile Legends, Free Fire, PUBG, Valorant, Genshin');
+  }
+}
+function openAuth(){document.getElementById('authModal').style.display='flex';}
+function closeAuth(){document.getElementById('authModal').style.display='none';}
+function toggleAuth(){authMode=authMode==='login'?'register':'login'; document.getElementById('authTitle').innerText=authMode==='login'?'Selamat Datang 👋':'Buat Akun Baru 🎉'; document.getElementById('authBtn').innerText=authMode==='login'?'MASUK':'DAFTAR GRATIS'; document.getElementById('regFields').style.display=authMode==='register'?'block':'none'; document.getElementById('authSwitchText').innerText=authMode==='login'?'Belum punya akun?':'Udah punya akun?'; document.getElementById('authSwitchBtn').innerText=authMode==='login'?'Daftar Gratis':'Masuk';}
+async function doAuth(){const email=document.getElementById('authEmail').value, password=document.getElementById('authPass').value; if(!email||!password){document.getElementById('authError').innerText='Isi email & password dulu!';return;} let url=authMode==='login'?'/api/login':'/api/register', body={email,password}; if(authMode==='register'){body.name=document.getElementById('regName').value; body.wa=document.getElementById('regWa').value;} const res=await fetch(url,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)}); const data=await res.json(); if(data.error){document.getElementById('authError').innerText=data.error; return;} localStorage.setItem('token',data.token); localStorage.setItem('user',JSON.stringify(data.user)); closeAuth(); updateAuthUI(); alert('Berhasil '+(authMode==='login'?'Login':'Daftar')+'! Selamat datang, '+data.user.name);}
+function updateAuthUI(){const user=JSON.parse(localStorage.getItem('user')||'null'); const token=localStorage.getItem('token'); if(user && token){document.getElementById('authArea').innerHTML=`<div style="display:flex;gap:8px;align-items:center"><span style="font-size:13px">Hi, <b>${user.name}</b></span><button onclick="logout()" style="background:#EF4444;color:#fff;border:none;padding:8px 14px;border-radius:100px;cursor:pointer;font-size:12px;font-weight:700">Logout</button></div>`;}}
+function logout(){localStorage.removeItem('token'); localStorage.removeItem('user'); location.reload();}
+updateAuthUI();
+</script>
+</body></html>
