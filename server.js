@@ -11,9 +11,10 @@ const JWT_SECRET = 'TOPUPKU-RAHASIA-123-GANTI-INI';
 const AUTH = Buffer.from(SERVER_KEY + ':').toString('base64');
 let orders = {};
 const USERS_FILE = 'users.json';
-if(!fs.existsSync(USERS_FILE)) fs.writeFileSync(USERS_FILE, '[]');
-const getUsers = () => JSON.parse(fs.readFileSync(USERS_FILE));
-const saveUsers = (u) => fs.writeFileSync(USERS_FILE, JSON.stringify(u, null, 2));
+let _usersCache = [];
+try{ if(fs.existsSync(USERS_FILE)) _usersCache = JSON.parse(fs.readFileSync(USERS_FILE,'utf8')); }catch(e){ _usersCache = []; }
+const getUsers = () => _usersCache;
+const saveUsers = (u) => { _usersCache = u; try{ fs.writeFileSync(USERS_FILE, JSON.stringify(u, null, 2)); }catch(e){} };
 const hash = (pw) => crypto.createHash('sha256').update(pw + 'TOPUPKU-SALT').digest('hex');
 
 const GAMES = {
