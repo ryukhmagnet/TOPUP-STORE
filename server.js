@@ -4,8 +4,7 @@ const jwt = require('jsonwebtoken');
 const fs = require('fs');
 const app = express();
 app.use(express.json());
-app.use(express.static('public'));
-
+app.use(express.static(path.join(__dirname, 'public')));
 const SERVER_KEY = 'SB-Mid-server-XXXX-KAMU';
 const JWT_SECRET = 'TOPUPKU-RAHASIA-123-GANTI-INI';
 const AUTH = Buffer.from(SERVER_KEY + ':').toString('base64');
