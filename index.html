@@ -6,8 +6,8 @@
 body{background:#070b16;color:#fff}
 header{border-bottom:1px solid #1a2233;position:sticky;top:0;background:#070b16;z-index:10}
 .top{max-width:1150px;margin:auto;display:flex;align-items:center;gap:28px;padding:14px 16px}
-.logo{font-weight:900;font-size:22px;letter-spacing:.5px}.logo i{color:#facc15;font-style:normal}.logo b{font-size:10px;background:#facc15;color:#111;padding:3px 7px;border-radius:99px;vertical-align:middle;margin-left:6px}
-nav{display:flex;gap:24px;font-weight:600;font-size:14px;color:#cbd5e1}nav a{color:#cbd5e1;text-decoration:none}
+.logo{font-weight:900;font-size:22px}.logo i{color:#facc15;font-style:normal}.logo b{font-size:10px;background:#facc15;color:#111;padding:3px 7px;border-radius:99px;vertical-align:middle;margin-left:6px}
+nav{display:flex;gap:24px;font-weight:600;font-size:14px}nav a{color:#cbd5e1;text-decoration:none}
 .login{margin-left:auto;background:#fff;color:#111;border:none;padding:10px 18px;border-radius:99px;font-weight:800;cursor:pointer}
 .hero{max-width:1150px;margin:auto;padding:36px 16px;display:grid;grid-template-columns:1.1fr .9fr;gap:32px;align-items:center}
 .badge{display:inline-block;background:rgba(250,204,21,.12);border:1px solid rgba(250,204,21,.4);color:#facc15;padding:7px 13px;border-radius:99px;font-size:12px;font-weight:700}
@@ -20,10 +20,10 @@ nav{display:flex;gap:24px;font-weight:600;font-size:14px;color:#cbd5e1}nav a{col
 .wrap{max-width:1150px;margin:auto;padding:10px 16px 40px}.sec h2{font-size:28px}.sec h2 span{color:#facc15}.sec p{color:#94a3b8;font-size:14px;margin-top:6px}
 .grid{display:grid;grid-template-columns:repeat(6,1fr);gap:14px;margin-top:18px}
 @media(max-width:800px){.hero{grid-template-columns:1fr}.hero h1{font-size:38px}nav{display:none}.grid{grid-template-columns:repeat(3,1fr)}}
-.g{background:#0f172a;border:1px solid #1e293b;border-radius:16px;overflow:hidden;cursor:pointer}.g:hover{border-color:#facc15;transform:translateY(-3px)}.g .th{height:88px;display:flex;align-items:center;justify-content:center;font-size:34px;font-weight:900}.g b{display:block;padding:10px 10px 2px;font-size:13px}.g span{display:block;padding:0 10px 10px;font-size:11px;color:#94a3b8}.tag{display:inline-block;background:#facc15;color:#111;font-size:10px;font-weight:900;padding:3px 7px;border-radius:99px;margin:0 10px 10px}
+.g{background:#0f172a;border:1px solid #1e293b;border-radius:16px;overflow:hidden;cursor:pointer}.g:hover{border-color:#facc15;transform:translateY(-3px)}.g .th{height:110px;background:#fff;display:flex;align-items:center;justify-content:center;overflow:hidden}.g .th img{width:100%;height:100%;object-fit:cover}.g b{display:block;padding:10px 10px 2px;font-size:13px}.g span{display:block;padding:0 10px 10px;font-size:11px;color:#94a3b8}.tag{display:inline-block;background:#facc15;color:#111;font-size:10px;font-weight:900;padding:3px 7px;border-radius:99px;margin:0 10px 10px}
 .modal{position:fixed;inset:0;background:rgba(0,0,0,.7);display:none;align-items:flex-end;justify-content:center;z-index:99}.modal.open{display:flex}.sheet{background:#0f172a;width:100%;max-width:520px;border-radius:20px 20px 0 0;max-height:92vh;overflow:auto;padding:18px;border:1px solid #1e293b}.close{float:right;border:none;background:#1e293b;color:#fff;width:32px;height:32px;border-radius:99px;cursor:pointer}
 .opt{border:1px solid #1e293b;border-radius:12px;padding:12px;display:flex;justify-content:space-between;margin:8px 0;cursor:pointer;background:#070b16}.opt.sel{border-color:#facc15;background:#1a1600}.price{color:#facc15;font-weight:900}
-input,select{width:100%;padding:12px;border:1px solid #1e293b;border-radius:12px;margin:8px 0;font-size:14px;outline:none;background:#070b16;color:#fff}
+input{width:100%;padding:12px;border:1px solid #1e293b;border-radius:12px;margin:8px 0;font-size:14px;outline:none;background:#070b16;color:#fff}
 .pay{border:1px solid #1e293b;border-radius:12px;padding:12px;margin:8px 0;cursor:pointer;display:flex;justify-content:space-between;background:#070b16}.pay.sel{border-color:#facc15;background:#1a1600}
 .qris{text-align:center;display:none}.qris img{width:220px;border-radius:12px}
 .big{width:100%;background:#facc15;color:#111;border:none;padding:14px;border-radius:12px;font-weight:900;font-size:15px;cursor:pointer;margin-top:10px}
@@ -38,30 +38,30 @@ footer{text-align:center;color:#64748b;font-size:12px;padding:24px;border-top:1p
 <footer>© 2026 TOPUP KU • Top Up Game Termurah & Terpercaya</footer>
 <script>
 const GAMES=[
-{n:"Free Fire",d:"Garena",c:"#FF6B00",e:"🔥",tag:"BEST SELLER",items:[["70 Diamond",9000],["140 Diamond",18000],["355 Diamond",45000],["720 Diamond",90000],["1440 Diamond",180000]]},
-{n:"Mobile Legends",d:"Moonton",c:"#2563EB",e:"⚔️",tag:"POPULER",items:[["86 Diamond",22000],["172 Diamond",44000],["257 Diamond",66000],["344 Diamond",88000],["706 Diamond",175000],["Weekly Diamond Pass",30000]]},
-{n:"PUBG Mobile",d:"Tencent",c:"#F59E0B",e:"🎯",tag:"POPULER",items:[["60 UC",15000],["325 UC",75000],["660 UC",150000],["1800 UC",380000]]},
-{n:"Honor of Kings",d:"Tencent",c:"#7C3AED",e:"👑",tag:"BARU",items:[["80 Token",16000],["240 Token",48000],["400 Token",80000],["800 Token",160000]]},
-{n:"Genshin Impact",d:"HoYoverse",c:"#0EA5E9",e:"🌸",tag:"",items:[["60 Genesis Crystal",15000],["300+30 Crystal",75000],["980+110 Crystal",240000],["1980+260 Crystal",480000],["Blessing of Welkin Moon",75000]]},
-{n:"Honkai Star Rail",d:"HoYoverse",c:"#EC4899",e:"🚀",tag:"",items:[["60 Oneiric Shard",15000],["300+30 Shard",75000],["980+110 Shard",240000],["Express Supply Pass",75000]]},
-{n:"Zenless Zone Zero",d:"HoYoverse",c:"#111827",e:"⚡",tag:"",items:[["60 Monochrome",15000],["300+30 Monochrome",75000],["980+110 Monochrome",240000],["Inter-Knot Membership",75000]]},
-{n:"Wuthering Waves",d:"Kuro Games",c:"#14B8A6",e:"🌊",tag:"",items:[["60 Lunite",15000],["300+30 Lunite",75000],["980+110 Lunite",240000],["Lunite Subscription",75000]]},
-{n:"Roblox",d:"Roblox Corp",c:"#EF4444",e:"🧱",tag:"",items:[["80 Robux",15000],["400 Robux",65000],["800 Robux",125000],["1700 Robux",250000]]},
-{n:"Valorant",d:"Riot Games",c:"#FF4655",e:"🎯",tag:"",items:[["475 VP",50000],["1000 VP",100000],["2050 VP",200000],["3650 VP",350000]]},
-{n:"Arena of Valor",d:"Garena",c:"#8B5CF6",e:"⚔️",tag:"",items:[["40 Voucher",10000],["100 Voucher",25000],["240 Voucher",60000],["400 Voucher",95000]]},
-{n:"Call of Duty Mobile",d:"Activision",c:"#111827",e:"🔫",tag:"",items:[["80 CP",15000],["420 CP",75000],["880 CP",145000],["2400 CP",380000]]},
-{n:"Blood Strike",d:"NetEase",c:"#DC2626",e:"💥",tag:"",items:[["100 Gold",15000],["300 Gold",42000],["500 Gold",70000],["1000 Gold",135000]]},
-{n:"Magic Chess Go Go",d:"Moonton",c:"#F59E0B",e:"♟️",tag:"",items:[["50 Diamond",15000],["100 Diamond",28000],["250 Diamond",68000],["500 Diamond",135000]]},
-{n:"Delta Force",d:"TiMi Studio",c:"#059669",e:"🪖",tag:"BARU",items:[["60 Delta Coin",12000],["300 Delta Coin",58000],["680 Delta Coin",125000],["1280 Delta Coin",235000]]},
-{n:"Love and Deepspace",d:"Infold",c:"#EC4899",e:"💜",tag:"",items:[["60 Crystal",15000],["300 Crystal",75000],["980 Crystal",240000],["Aurora Pass",75000]]},
-{n:"Stumble Guys",d:"Scopely",c:"#7C3AED",e:"🏃",tag:"",items:[["100 Gems",15000],["500 Gems",65000],["1000 Gems",125000],["Stumble Pass",75000]]},
-{n:"EFootball",d:"Konami",c:"#2563EB",e:"⚽",tag:"",items:[["100 Coin",16000],["550 Coin",80000],["1050 Coin",155000],["2150 Coin",310000]]},
-{n:"FC Mobile",d:"EA Sports",c:"#059669",e:"⚽",tag:"",items:[["100 FC Point",16000],["520 FC Point",80000],["1050 FC Point",155000],["2150 FC Point",310000]]},
-{n:"Steam Wallet",d:"Steam",c:"#111827",e:"🎮",tag:"",items:[["Steam 12000",13000],["Steam 45000",47000],["Steam 60000",62000],["Steam 120000",123000]]},
-{n:"Google Play",d:"Google",c:"#16A34A",e:"▶️",tag:"",items:[["Google Play 5000",6000],["Google Play 10000",11000],["Google Play 20000",21000],["Google Play 50000",52000]]}
+{n:"Free Fire",d:"Garena",img:"https://cdn1.codashop.com/S/content/common/images/mno/freefire.png",tag:"BEST SELLER",items:[["70 Diamond",9000],["140 Diamond",18000],["355 Diamond",45000],["720 Diamond",90000],["1440 Diamond",180000]]},
+{n:"Mobile Legends",d:"Moonton",img:"https://cdn1.codashop.com/S/content/common/images/mno/mobile-legends.png",tag:"POPULER",items:[["86 Diamond",22000],["172 Diamond",44000],["257 Diamond",66000],["344 Diamond",88000],["706 Diamond",175000],["Weekly Diamond Pass",30000]]},
+{n:"PUBG Mobile",d:"Tencent",img:"https://cdn1.codashop.com/S/content/common/images/mno/pubg-mobile.png",tag:"POPULER",items:[["60 UC",15000],["325 UC",75000],["660 UC",150000],["1800 UC",380000]]},
+{n:"Honor of Kings",d:"Tencent",img:"https://cdn1.codashop.com/S/content/common/images/mno/honor-of-kings.png",tag:"BARU",items:[["80 Token",16000],["240 Token",48000],["400 Token",80000],["800 Token",160000]]},
+{n:"Genshin Impact",d:"HoYoverse",img:"https://cdn1.codashop.com/S/content/common/images/mno/genshin-impact.png",tag:"",items:[["60 Genesis Crystal",15000],["300+30 Crystal",75000],["980+110 Crystal",240000],["Blessing of Welkin Moon",75000]]},
+{n:"Honkai Star Rail",d:"HoYoverse",img:"https://cdn1.codashop.com/S/content/common/images/mno/honkai-star-rail.png",tag:"",items:[["60 Oneiric Shard",15000],["300+30 Shard",75000],["980+110 Shard",240000],["Express Supply Pass",75000]]},
+{n:"Zenless Zone Zero",d:"HoYoverse",img:"https://cdn1.codashop.com/S/content/common/images/mno/zenless-zone-zero.png",tag:"",items:[["60 Monochrome",15000],["300+30 Monochrome",75000],["980+110 Monochrome",240000]]},
+{n:"Wuthering Waves",d:"Kuro Games",img:"https://cdn1.codashop.com/S/content/common/images/mno/wuthering-waves.png",tag:"",items:[["60 Lunite",15000],["300+30 Lunite",75000],["980+110 Lunite",240000]]},
+{n:"Roblox",d:"Roblox Corp",img:"https://cdn1.codashop.com/S/content/common/images/mno/roblox.png",tag:"",items:[["80 Robux",15000],["400 Robux",65000],["800 Robux",125000],["1700 Robux",250000]]},
+{n:"Valorant",d:"Riot Games",img:"https://cdn1.codashop.com/S/content/common/images/mno/valorant.png",tag:"",items:[["475 VP",50000],["1000 VP",100000],["2050 VP",200000],["3650 VP",350000]]},
+{n:"Arena of Valor",d:"Garena",img:"https://cdn1.codashop.com/S/content/common/images/mno/arena-of-valor.png",tag:"",items:[["40 Voucher",10000],["100 Voucher",25000],["240 Voucher",60000]]},
+{n:"Call of Duty Mobile",d:"Activision",img:"https://cdn1.codashop.com/S/content/common/images/mno/call-of-duty-mobile.png",tag:"",items:[["80 CP",15000],["420 CP",75000],["880 CP",145000],["2400 CP",380000]]},
+{n:"Blood Strike",d:"NetEase",img:"https://cdn1.codashop.com/S/content/common/images/mno/blood-strike.png",tag:"",items:[["100 Gold",15000],["300 Gold",42000],["500 Gold",70000],["1000 Gold",135000]]},
+{n:"Magic Chess Go Go",d:"Moonton",img:"https://cdn1.codashop.com/S/content/common/images/mno/magic-chess-go-go.png",tag:"",items:[["50 Diamond",15000],["100 Diamond",28000],["250 Diamond",68000]]},
+{n:"Delta Force",d:"TiMi Studio",img:"https://cdn1.codashop.com/S/content/common/images/mno/delta-force.png",tag:"BARU",items:[["60 Delta Coin",12000],["300 Delta Coin",58000],["680 Delta Coin",125000]]},
+{n:"Love and Deepspace",d:"Infold",img:"https://cdn1.codashop.com/S/content/common/images/mno/love-and-deepspace.png",tag:"",items:[["60 Crystal",15000],["300 Crystal",75000],["980 Crystal",240000]]},
+{n:"Stumble Guys",d:"Scopely",img:"https://cdn1.codashop.com/S/content/common/images/mno/stumble-guys.png",tag:"",items:[["100 Gems",15000],["500 Gems",65000],["1000 Gems",125000]]},
+{n:"EFootball",d:"Konami",img:"https://cdn1.codashop.com/S/content/common/images/mno/efootball.png",tag:"",items:[["100 Coin",16000],["550 Coin",80000],["1050 Coin",155000]]},
+{n:"FC Mobile",d:"EA Sports",img:"https://cdn1.codashop.com/S/content/common/images/mno/fc-mobile.png",tag:"",items:[["100 FC Point",16000],["520 FC Point",80000],["1050 FC Point",155000]]},
+{n:"Steam Wallet",d:"Steam",img:"https://cdn1.codashop.com/S/content/common/images/mno/steam.png",tag:"",items:[["Steam 12000",13000],["Steam 45000",47000],["Steam 60000",62000]]},
+{n:"Google Play",d:"Google",img:"https://cdn1.codashop.com/S/content/common/images/mno/google-play.png",tag:"",items:[["Google Play 5000",6000],["Google Play 10000",11000],["Google Play 20000",21000]]}
 ];
 let cur=null,sel=null,pay='QRIS';let grid=document.getElementById('grid');
-GAMES.forEach((g,i)=>{let d=document.createElement('div');d.className='g';d.innerHTML=`<div class="th" style="background:${g.c}">${g.e}</div><b>${g.n}</b><span>${g.d}</span>${g.tag?`<span class="tag">${g.tag}</span>`:''}`;d.onclick=()=>openM(i);grid.appendChild(d)});
+GAMES.forEach((g,i)=>{let d=document.createElement('div');d.className='g';d.innerHTML=`<div class="th"><img src="${g.img}" onerror="this.style.display='none';this.parentElement.innerHTML='<b style=color:#111;font-size:22px>${g.n}</b>'"></div><b>${g.n}</b><span>${g.d}</span>${g.tag?`<span class="tag">${g.tag}</span>`:''}`;d.onclick=()=>openM(i);grid.appendChild(d)});
 function openM(i){cur=GAMES[i];sel=null;document.getElementById('mTitle').innerText='Top Up '+cur.n;document.getElementById('mDesc').innerText=cur.d+' • Proses 1 menit • Garansi';let n=document.getElementById('nom');n.innerHTML='';cur.items.forEach(it=>{let div=document.createElement('div');div.className='opt';div.innerHTML=`<div><b>${it[0]}</b><br><small style="color:#94a3b8">Stok Ready</small></div><span class="price">Rp ${it[1].toLocaleString('id-ID')}</span>`;div.onclick=()=>{document.querySelectorAll('.opt').forEach(o=>o.classList.remove('sel'));div.classList.add('sel');sel=it};n.appendChild(div)});document.getElementById('modal').classList.add('open');document.getElementById('qrisBox').style.display='none'}
 function closeM(){document.getElementById('modal').classList.remove('open')}
 function setPay(el,p){pay=p;document.querySelectorAll('.pay').forEach(e=>e.classList.remove('sel'));el.classList.add('sel')}
