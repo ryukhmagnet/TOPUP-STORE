@@ -3,8 +3,8 @@
 <title>TOPUPKU — Top Up Game Paling Murah, 1 Menit Masuk.</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',system-ui,sans-serif}
-body{background:url('background.jpg') no-repeat center center fixed; background-size:cover;color:#fff}
-header{border-bottom:1px solid #1a2233;position:sticky;top:0;background:url('background.jpg') no-repeat center center fixed; background-size:cover;z-index:10}
+body{background:#070b16;color:#fff}
+header{border-bottom:1px solid #1a2233;position:sticky;top:0;background:#070b16;z-index:10}
 .top{max-width:1150px;margin:auto;display:flex;align-items:center;gap:28px;padding:14px 16px}
 .logo{font-weight:900;font-size:22px}.logo i{color:#facc15;font-style:normal}.logo b{font-size:10px;background:#facc15;color:#111;padding:3px 7px;border-radius:99px;vertical-align:middle;margin-left:6px}
 nav{display:flex;gap:24px;font-weight:600;font-size:14px}nav a{color:#cbd5e1;text-decoration:none}
@@ -13,20 +13,20 @@ nav{display:flex;gap:24px;font-weight:600;font-size:14px}nav a{color:#cbd5e1;tex
 .badge{display:inline-block;background:rgba(250,204,21,.12);border:1px solid rgba(250,204,21,.4);color:#facc15;padding:7px 13px;border-radius:99px;font-size:12px;font-weight:700}
 .hero h1{font-size:56px;line-height:.95;margin:16px 0}.hero h1 span{color:#facc15}
 .hero p{color:#94a3b8;line-height:1.6;max-width:500px}
-.search{margin-top:20px;background:url('background.jpg') no-repeat center center fixed; background-size:cover; background-color:transparent;border:1px solid #1e293b;border-radius:12px;display:flex;padding:6px}.search input{flex:1;background:none;border:none;outline:none;color:#fff;padding:12px;font-size:14px}.search button{background:#facc15;border:none;padding:12px 20px;border-radius:10px;font-weight:900;cursor:pointer}
+.search{margin-top:20px;background:#0f172a;border:1px solid #1e293b;border-radius:12px;display:flex;padding:6px}.search input{flex:1;background:none;border:none;outline:none;color:#fff;padding:12px;font-size:14px}.search button{background:#facc15;border:none;padding:12px 20px;border-radius:10px;font-weight:900;cursor:pointer}
 .stats{display:flex;gap:36px;margin-top:24px}.stats b{font-size:20px}.stats span{display:block;color:#64748b;font-size:12px;margin-top:2px}
-.card-img{border-radius:20px;overflow:hidden;background:url('background.jpg') no-repeat center center fixed; background-size:cover; background-color:transparent;border:1px solid #1e293b}.card-img img{width:100%;height:280px;object-fit:cover;display:block}.card-img .in{padding:16px;display:flex;justify-content:space-between;align-items:center}.card-img .in small{color:#94a3b8}.card-img .in .pr{font-weight:900;font-size:19px}.card-img .in s{color:#64748b;font-size:13px}
+.card-img{border-radius:20px;overflow:hidden;background:#0f172a;border:1px solid #1e293b}.card-img img{width:100%;height:280px;object-fit:cover;display:block}.card-img .in{padding:16px;display:flex;justify-content:space-between;align-items:center}.card-img .in small{color:#94a3b8}.card-img .in .pr{font-weight:900;font-size:19px}.card-img .in s{color:#64748b;font-size:13px}
 .btn-y{background:#facc15;border:none;padding:10px 18px;border-radius:99px;font-weight:900;cursor:pointer}
 .wrap{max-width:1150px;margin:auto;padding:10px 16px 40px}.sec h2{font-size:28px}.sec h2 span{color:#facc15}.sec p{color:#94a3b8;font-size:14px;margin-top:6px}
 .grid{display:grid;grid-template-columns:repeat(6,1fr);gap:14px;margin-top:18px}
 @media(max-width:800px){.hero{grid-template-columns:1fr}.hero h1{font-size:38px}nav{display:none}.grid{grid-template-columns:repeat(3,1fr)}}
-.g{background:url('background.jpg') no-repeat center center fixed; background-size:cover; background-color:transparent;border:1px solid #1e293b;border-radius:16px;overflow:hidden;cursor:pointer}.g:hover{border-color:#facc15;transform:translateY(-3px)}
+.g{background:#0f172a;border:1px solid #1e293b;border-radius:16px;overflow:hidden;cursor:pointer}.g:hover{border-color:#facc15;transform:translateY(-3px)}
 .g .th{height:110px;display:flex;align-items:center;justify-content:center;background:#fff}.g .th img{width:100%;height:100%;object-fit:cover}.g .th .lg{width:64px;height:64px;background:#111;border-radius:18px;display:flex;align-items:center;justify-content:center;font-size:24px;font-weight:900;color:#fff}
 .g b{display:block;padding:10px 10px 2px;font-size:13px}.g span{display:block;padding:0 10px 10px;font-size:11px;color:#94a3b8}.tag{display:inline-block;background:#facc15;color:#111;font-size:10px;font-weight:900;padding:3px 7px;border-radius:99px;margin:0 10px 10px}
-.modal{position:fixed;inset:0;background:rgba(0,0,0,.7);display:none;align-items:flex-end;justify-content:center;z-index:99}.modal.open{display:flex}.sheet{background:url('background.jpg') no-repeat center center fixed; background-size:cover; background-color:transparent;width:100%;max-width:520px;border-radius:20px 20px 0 0;max-height:92vh;overflow:auto;padding:18px;border:1px solid #1e293b}.close{float:right;border:none;background:#1e293b;color:#fff;width:32px;height:32px;border-radius:99px;cursor:pointer}
-.opt{border:1px solid #1e293b;border-radius:12px;padding:12px;display:flex;justify-content:space-between;margin:8px 0;cursor:pointer;background:url('background.jpg') no-repeat center center fixed; background-size:cover}.opt.sel{border-color:#facc15;background:#1a1600}.price{color:#facc15;font-weight:900}
-input{width:100%;padding:12px;border:1px solid #1e293b;border-radius:12px;margin:8px 0;font-size:14px;outline:none;background:url('background.jpg') no-repeat center center fixed; background-size:cover;color:#fff}
-.pay{border:1px solid #1e293b;border-radius:12px;padding:12px;margin:8px 0;cursor:pointer;display:flex;justify-content:space-between;background:url('background.jpg') no-repeat center center fixed; background-size:cover}.pay.sel{border-color:#facc15;background:#1a1600}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.7);display:none;align-items:flex-end;justify-content:center;z-index:99}.modal.open{display:flex}.sheet{background:#0f172a;width:100%;max-width:520px;border-radius:20px 20px 0 0;max-height:92vh;overflow:auto;padding:18px;border:1px solid #1e293b}.close{float:right;border:none;background:#1e293b;color:#fff;width:32px;height:32px;border-radius:99px;cursor:pointer}
+.opt{border:1px solid #1e293b;border-radius:12px;padding:12px;display:flex;justify-content:space-between;margin:8px 0;cursor:pointer;background:#070b16}.opt.sel{border-color:#facc15;background:#1a1600}.price{color:#facc15;font-weight:900}
+input{width:100%;padding:12px;border:1px solid #1e293b;border-radius:12px;margin:8px 0;font-size:14px;outline:none;background:#070b16;color:#fff}
+.pay{border:1px solid #1e293b;border-radius:12px;padding:12px;margin:8px 0;cursor:pointer;display:flex;justify-content:space-between;background:#070b16}.pay.sel{border-color:#facc15;background:#1a1600}
 .qris{text-align:center;display:none}.qris img{width:220px;border-radius:12px}
 .big{width:100%;background:#facc15;color:#111;border:none;padding:14px;border-radius:12px;font-weight:900;font-size:15px;cursor:pointer;margin-top:10px}
 footer{text-align:center;color:#64748b;font-size:12px;padding:24px;border-top:1px solid #1e293b}
@@ -76,4 +76,4 @@ function closeM(){document.getElementById('modal').classList.remove('open')}
 function setPay(el,p){pay=p;document.querySelectorAll('.pay').forEach(e=>e.classList.remove('sel'));el.classList.add('sel')}
 function checkout(){pay='QRIS';if(!sel){alert('Pilih nominal dulu Bos!');return}let id=document.getElementById('uid').value.trim();if(!id){alert('Isi ID Game dulu!');return}if(pay==='QRIS'){document.getElementById('qrisBox').style.display='block';document.getElementById('qrisTotal').innerText=cur.n+' - '+sel[0]+' - Total Rp '+sel[1].toLocaleString('id-ID')}else{let txt=`Halo TOPUP KU, saya mau top up:%0A%0AGame: ${cur.n}%0ANominal: ${sel[0]}%0AHarga: Rp ${sel[1].toLocaleString('id-ID')}%0AID: ${id}%0AServer: ${document.getElementById('server').value||'-'}`;window.open('https://wa.me/6288901607470?text='+txt,'_blank')}}
 document.getElementById('search').addEventListener('input',e=>{let q=e.target.value.toLowerCase();document.querySelectorAll('.g').forEach((c,i)=>{c.style.display=GAMES[i].n.toLowerCase().includes(q)?'block':'none'})});
-</script><script>document.body.style.background="url('background.jpg') no-repeat center center fixed"; document.body.style.backgroundSize="cover"; document.querySelectorAll("*").forEach(e=>{if(getComputedStyle(e).backgroundColor==="rgb(7, 11, 22)"||getComputedStyle(e).backgroundColor==="rgb(15, 23, 42)"){e.style.background="transparent"}});</script></body></html>
+</script></body></html>
